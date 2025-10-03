@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+    <style>
+        h1 {
+            text-align: center;
+        }
+
+        #image {
+            width: 90%;
+            height: 30vh;
+            margin: 30px;
+            background-color: lightblue;
+        }
+
+        h2 {
+            display: inline-block;
+            gap: 50px;
+        }
+    </style>
+    
+</head>
+
+<body>
+    <h1>Images Scrolling</h1>
+    <h2 id="demo"></h2>
+
+    <!-- <script>
+        let demo = document.getElementById("demo").onload = function() {scrollimage()}
+        function scrollimage(){
+           demo.textContent = "Hello help with chatgpt"
+        }
+    </script> --> 
+    <script>
+    const demo = document.getElementById("demo");
+    const messages = [
+        "Hello help with chatgpt",
+        "Welcome to image scrolling",
+        "Enjoy your day!",
+        "welcome my fauorite",
+        "All ways is my good "
+    ];
+    let index = 0;
+
+    function scrollimage() {
+        demo.textContent = messages[index];
+        index = (index + 1) % messages.length;
+    }
+
+    setInterval(scrollimage, 2000); // Change text every 2 seconds
+    // setInterval(()=>  demo.textContent = messages[index = (index = (index + 1) % messages.length)],2000)
+</script>
+</body>
+
+</html>

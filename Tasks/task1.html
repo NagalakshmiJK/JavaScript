@@ -1,0 +1,11 @@
+<input id="write" onkeyup="content()">
+<h1 id="readwrite"></h1>
+<script>
+    var write = document.getElementById('write')
+    var readwrite = document.getElementById('readwrite');
+
+    function content(){
+        readwrite.textContent = write.value 
+    }
+
+</script>

@@ -1,0 +1,14 @@
+
+<div class="firstclass" onclick="color(event)"><h1>Admins</h1></div>
+<div class="firstclass" onclick="color(event)"><h1>user1</h1></div>
+<div class="firstclass" onclick="color(event)"><h1>user2</h1></div>
+<div class="firstclass" onclick="color(event)"><h1>user3</h1></div>
+
+<script>
+    let first = document.getElementsByClassName('firstclass')
+    console.log(first)
+    function color(event){
+        console.log(event.target.textContent)
+        // event.target.textContent.style.backgroundColor = "red"
+    }
+</script>

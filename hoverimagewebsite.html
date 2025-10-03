@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Hover image</title>
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .banner{
+            width: 500px;
+            height: 300px;
+            position: absolute;
+        }
+        img{
+            width: 300px;
+            height: 300px;
+        }
+        .touch{
+            background-color: slategray;
+            opacity:40%;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            display: none;
+        }
+        .msg{
+            display: none;
+            position: absolute;
+            background-color: lightseagreen;
+            width: 300px;
+            height: 100px;
+            padding: 30px;
+            left: 40%;
+            top: 40%;
+        }
+        button{
+            padding: 10px;
+            border-radius: 10px;
+            outline: none;
+            border: none;
+            margin: 10px 50px;
+        }
+       </style>
+    </head>
+    <body>
+       <div class="banner">
+        <img src="imagesscrolling/anniversary.jpg" onmouseover="displaytext()" onmouseout="hidedisplay()">
+       </div>
+       <div class="touch"></div>
+       <div>
+        <div class="msg">
+            <h2>You have viewed some more details</h2>
+            <button>View More</button>
+        </div>
+       </div>
+      
+       <script>
+           const touch = document.querySelector(".touch")
+           const message = document.querySelector(".msg")
+           const displaytext = () => {
+              touch.style.display="block"
+              message.style.display="block"
+           }
+
+           const hidedisplay = () => {
+              touch.style.display="none"
+              message.style.display="none"
+           }
+       </script>
+    </body>
+</html>

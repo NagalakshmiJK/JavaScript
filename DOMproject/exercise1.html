@@ -1,0 +1,13 @@
+<input id="num">
+<button onclick="square()">square</button>
+<p id="result">square Number</p>
+
+<script defer>
+   function square(){
+      var t = Number(document.getElementById("num").value)
+      var r = document.getElementById("result")
+      var mul = t * t
+      r.innerHTML = "Square Number is "+mul
+   }
+
+</script>

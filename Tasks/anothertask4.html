@@ -1,0 +1,11 @@
+<h1 id="name">Name</h1>
+<button onclick="changename(event)">Hari</button>
+<button onclick="changename(event)">Renu</button>
+<button onclick="changename(event)">Lakshmi</button>
+
+<script>
+    const name = document.getElementById('name')
+    function changename(event){
+        name.textContent = event.target.textContent
+    }
+</script>

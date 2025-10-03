@@ -1,0 +1,25 @@
+<style>
+    div{
+        background-color: lightcoral;
+        width: 100px;
+        height:100px;
+        transition: 1s;
+    }
+    #boxwidth{
+        width: 600px;    
+    }
+    .boxheight{
+        height: 150px;
+    }
+</style>
+<div id="box"></div>
+<button onclick="changecolor()">click</button>
+<script>
+    var box = document.getElementById('box')
+
+    function changecolor(){
+        box.setAttribute('id','boxwidth')
+        box.setAttribute('class','boxheight')
+        box.style.backgroundColor = "lightseagreen"
+    }
+</script>

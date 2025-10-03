@@ -1,0 +1,24 @@
+<h2>Guesh the Character of name "nagalakshmi"</h2><br>
+<input id="guesschar">
+<button onclick="checkchar()">Check</button>
+<p id="result">You are Right/Wrong</p>
+
+<script>
+    const guesschar = document.getElementById('guesschar')
+    const result = document.getElementById('result')
+    var n = Math.floor(Math.random()*11)
+    var name = "nagalakshmi"
+    function checkchar(){
+        var guessingcharacter = guesschar.value
+        if(guessingcharacter === name.charAt(n))
+        {
+            alert("You are Right so win....")
+            result.textContent = "You are Right"
+            n = Math.floor(Math.random()*11)
+        }
+        else
+        {
+            result.textContent = "you are wrong"
+        }
+    }
+</script>

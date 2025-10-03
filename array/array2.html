@@ -1,0 +1,16 @@
+<!-- let image =[blue2.png,girl.png,girl2.png] -->
+<h1>Images</h1>
+<button onclick="scrollimage()">Click</button>
+<h2></h2>
+
+<script>
+    const h2 =document.querySelector('h2')
+    console.log(h2)
+    function scrollimage(){
+        h2.textContent = "scroll image"
+        let image = ['blue2.png','girl.png','girl2.png'];
+        for(let i=0;i<2;i++){
+            h2.textContent = image[i]
+        }
+    }
+</script>

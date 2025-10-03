@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Navbar</title>
+    <meta name="viewport" content="width=device-width,  initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        }
+
+        nav {
+            width: 100%;
+            height: 50px;
+            background-color: slategray;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        ul {
+            margin-left: 30px;
+        }
+
+        li {
+            list-style: none;
+            display: inline-block;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            margin: 30px;
+            font-size: 18px;
+            position: relative;
+        }
+
+        #menu-item,
+        #cancel-item {
+            display: none;
+        }
+
+        .model::after {
+            content: '';
+            width: 0%;
+            height: 4px;
+            display: block;
+            position: absolute;
+            background-color: blue;
+            border-radius: 4px;
+            left: 0;
+            bottom: -7px;
+            transition: 1s;
+        }
+
+        .model:hover::after {
+            width: 100%;
+        }
+
+
+        @media screen and (max-width:780px) {
+            nav {
+                height: 50px;
+                top: 20px;
+                align-items: start;
+            }
+
+            ul {
+                margin-top: 10%;
+                margin-left: 20%;
+            }
+
+            li {
+                display: none;
+                padding-top: 40px;
+            }
+
+            #menu-item {
+                display: block;
+                cursor: pointer;
+            }
+
+            .menu {
+                align-items: center;
+                width: 30px;
+                height: 4px;
+                margin: 5px;
+                background-color: salmon;
+            }
+
+            #cancel {
+                display: none;
+                cursor: pointer;
+                margin-top: 13px;
+            }
+
+            .cancel-item {
+                width: 27px;
+                height: 4px;
+                background-color: white;
+            }
+
+            #one {
+                transform: rotate(-47deg) translateY(3px);
+            }
+
+            #two {
+                transform: rotate(47deg) translateY(-2.9px);
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h1>Navbar</h1>
+        <ul>
+            <li><a href="#" class="model" onclick="hide()">Home</a></li>
+            <li><a href="#" class="model" onclick="hide()">Aboutus</a></li>
+            <li><a href="#" class="model" onclick="hide()">Services</a></li>
+            <li><a href="#" class="model" onclick="hide()">Contact</a></li>
+            <li><a href="#" class="model" onclick="hide()">Login</a></li>
+        </ul>
+        <div onclick="view()" id="menu-item">
+            <div class="menu"></div>
+            <div class="menu"></div>
+            <div class="menu"></div>
+        </div>
+        <div onclick="hide()" id="cancel">
+            <div class="cancel-item" id="one"></div>
+            <div class="cancel-item" id="two"></div>
+        </div>
+    </nav>
+    <script>
+        const menu = document.getElementById("menu-item")
+        const listtext = document.querySelectorAll("li")
+        const cancel = document.getElementById("cancel")
+        const unorder = document.querySelector("ul")
+
+        function view() {
+            for (i = 0; i < listtext.length; i++) {
+                listtext[i].style.display = "block"
+            }
+            cancel.style.display = "block"
+            menu.style.display = "none"
+        }
+        window.addEventListener('resize',()=> {
+            if(window.innerWidth>780){
+                for(i=0;i<listtext.length;i++)
+                     listtext[i].style.display="inline-block"
+                
+                menu.style.display="none"
+                cancel.style.display="none"
+            }
+            else{
+                hide()
+            }
+        })
+
+        function hide() {
+            menu.style.display = "block"
+            cancel.style.display = "none"
+
+            if (window.innerWidth <= 780) {
+                for (i = 0; i < listtext.length; i++) {
+                    listtext[i].style.display = "none"
+                }
+            }
+        }
+
+
+    </script>
+</body>
+
+</html>

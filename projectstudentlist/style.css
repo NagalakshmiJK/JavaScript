@@ -1,0 +1,57 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif,'Poppins';
+    
+}
+#heading1{
+    text-align: center;
+    position: relative;
+    color: purple;
+}
+#frm{
+    margin-top: 30px;
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform:translate(-50%,-50%);
+}
+#table1 tr{
+    padding: 35px 0;
+}
+#table1 tr td {
+    padding: 2px 15px;
+}
+#table1 tr td input{
+    padding: 4px;
+    border:0.5px solid ;
+}
+#savebtn{
+    position: absolute;
+    top: 45%;
+    left: 20%;
+    transform: translate(-50%,-50%);
+    padding: 4px 30px;
+    font-size: 16px;
+    margin:5% 30%;
+    border: 1px solid white;
+    /* background-color: rgba(32, 178, 171, 0.658); */
+    background-color: rgb(32 178 44 / 95%);
+}
+#table2{
+    position: absolute;
+    top: 65%;
+    left: 22%;
+    border: 2px solid black;
+}
+#table2  thead tr, #table2 td{
+    border: 1px solid black;
+    padding: 5px 20px;
+}
+#delete{
+    background-color: red;
+}
+#table2 thead{
+    background-color: rgb(21 185 164 / 84%);
+    color: white;
+}

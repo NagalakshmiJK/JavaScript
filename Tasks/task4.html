@@ -1,0 +1,24 @@
+<h1 id="display">Name</h1>
+<button onclick="brother()">Hari</button>
+<button onclick="sister()">Renu</button>
+<button onclick="me()">Lakshmi</button>
+<script>
+    console.log(document.getElementById('display'))
+    const name = document.getElementById('display')
+    console.log(name.textContent)
+    function brother(){
+        name.textContent = "Hari"
+        console.log(name.textContent)
+        console.log("hari")
+    }
+
+    function sister(){
+        name.textContent = "Renu"
+        console.log("renu")
+    }
+
+    function me(){
+        name.textContent = "Lakshmi"
+        console.log("lakshmi")
+    }
+</script>

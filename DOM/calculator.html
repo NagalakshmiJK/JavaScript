@@ -1,0 +1,46 @@
+<input type="number" id="num1">
+<input type="number" id="num2"><br>
+<button onclick="adding()">ADD</button>
+<button onclick="subtrction()">SUB</button>
+<button onclick="multiplication()">MUL</button>
+<button onclick="division()">DIV</button>
+<p id="result">Result </p>
+<script>
+    var a = document.getElementById("num1")
+
+    var b = document.getElementById("num2")
+
+    var r = document.getElementById("result")
+
+    function adding() {
+        var anumber = Number(a.value)
+        var bnumber = Number(b.value)
+        var c = anumber + bnumber;
+        console.log(c)
+        r.textContent = "Result " + c
+    }
+
+    function subtrction() {
+        var anumber = Number(a.value)
+        var bnumber = Number(b.value)
+        c = anumber - bnumber;
+        console.log(c)
+        r.textContent = "Result " + c
+    }
+
+    function multiplication() {
+        var anumber = Number(a.value)
+        var bnumber = Number(b.value)
+        c = anumber * bnumber
+        console.log(c)
+        r.textContent = "Result " + c
+    }
+    
+    function division(){
+        var anumber = Number(a.value)
+        var bnumber = Number(b.value)
+        c = anumber/bnumber
+        console.log(c)
+        r.textContent = "Result "+c
+    }
+</script>

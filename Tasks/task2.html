@@ -1,0 +1,12 @@
+<button onclick="content()">Add</button>
+<div id="write"></div>
+<script>
+  var write = document.getElementById("write");
+  function content() {
+    var head1 = document.createElement("h1");
+    head1.textContent = "Hello";
+    // console.log(head1);
+    // console.log(write);
+    write.append(head1);
+  }
+</script>

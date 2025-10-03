@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: lightblue;
+      }
+      h1 {
+        text-align: center;
+        color: blue;
+      }
+      img {
+        width: 200px;
+        height: 200px;
+      }
+      .photo-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .photo-container div {
+        /* margin: 20px; */
+        flex-basis: 25%;
+        align-items: center;
+        /* flex-grow: 1; */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Image Style</h1>
+    <div class="photo-container">
+      <div>
+        <img src="./imagesscrolling/anniversary.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/birthday3.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/birthday2.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/gift2.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/gift4.webp" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/anniversary.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/sister2.webp" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/birthday3.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/gift4.webp" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+      <div>
+        <img src="./imagesscrolling/gift2.jpg" alt="" />
+        <h2>Gift Photos</h2>
+      </div>
+    </div>
+  </body>
+</html>

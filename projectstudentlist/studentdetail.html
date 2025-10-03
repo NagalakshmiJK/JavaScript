@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>todo list</title>
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="heading1">Course Apply Form</h1>
+    <form id="frm">
+        <table id="table1">
+            <tr>
+                <td>Name</td>
+                <td><input id="yourname"></td>
+            </tr>
+            <tr>
+                <td>Course</td>
+                <td><input id="course"></td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td><input id="email"></td>
+            </tr>
+            <tr>
+                <td>Qualification</td>
+                <td><input id="qualification"></td>
+            </tr>
+            <tr>
+                <td>Current Location</td>
+                <td><input id="current_location"></td>
+            </tr>
+            <tr>
+                <td>Type</td>
+                <td id="paytype">
+                    <input type="radio" name="payment" value="Paid">Paid<br>
+                    <input type="radio" name="payment" value="Unpaid">Unpaid<br>
+                    <input type="radio" name="payment" value="Stipend">Stipend
+                </td>
+            </tr>
+        </table>
+    </form>
+    <button id="savebtn" onclick="return savedata()">Save</button>
+
+    <table id="table2">
+        <thead id="tablehead">
+            <tr>
+                <td>Name</td>
+                <td>Course</td>
+                <td>Email</td>
+                <td>Qualification</td>
+                <td>CurrentLocation</td>
+                <td>Type</td>
+                <td>Action</td>
+            </tr>
+        </thead>
+    </table>
+<script src="script.js"></script>
+</body>
+
+</html>

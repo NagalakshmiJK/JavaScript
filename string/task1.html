@@ -1,0 +1,14 @@
+<h2>Celcius to Fahrenhit</h2>
+<input id="celcius">
+<button onclick="convert()">Convert</button>
+<h4 id="fahrenhit"></h4>
+
+<script>
+    const celcius = document.getElementById('celcius')
+    const fahrenhit = document.getElementById('fahrenhit')
+    function convert(){
+        var c = Number(celcius.value)
+        var f = (c*9/5)+32
+        fahrenhit.textContent = " Fahrenhit "+f.toFixed(2)
+    }
+</script>

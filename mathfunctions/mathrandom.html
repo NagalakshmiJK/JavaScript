@@ -1,0 +1,35 @@
+<h1>Guess The Number</h1><br>
+<input id="guessnum">
+<button onclick="guessingnumber()">Check</button>
+<p id="checknum">Your right/wrong</p>
+<p id="Score">Your Score 10</p>
+<script>
+    var a = 10
+    var num = document.getElementById("guessnum")
+    var checknum = document.getElementById("checknum")
+    var score = document.getElementById("Score")
+    var randomnum = Math.floor(Math.random() * 10 + 1)
+    console.log(randomnum)
+    function guessingnumber() {
+        var guessnumber = Number(num.value) 
+        if (randomnum === guessnumber) {
+            alert("You Win \n go to next Level")
+            randomnum = Math.floor(Math.random() * 10 + 1)
+            checknum.innerHTml = "You are Won"
+            a=10
+            score.textContent = "Your Score "+a
+            
+        }
+        else {
+            checknum.innerHTML = "Wrong"
+            a = a - 1
+            score.innerHTML = "your Score "+a
+        }
+        if(a ==0 )
+       {
+         alert("you are loss...")
+         a=11
+         guessingnumber()
+       }
+    }
+</script>

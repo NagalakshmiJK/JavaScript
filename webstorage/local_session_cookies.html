@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>storage</title>
+  </head>
+  <body>
+    <label for="username">Enter Username</label><br />
+    <input id="username" type="text" /><br />
+    <label for="password">Enter password</label><br />
+    <input id="password" type="password" /><br />
+    <button onclick="login()">Login</button>
+    <script>
+      localStorage.setItem("userName", "Nagalakshmi");
+      console.log(localStorage.getItem("userName"));
+      localStorage.setItem("Password", "Password@2025");
+      console.log(localStorage.getItem("Password"));
+      localStorage.setItem("location", "Mumbai");
+      console.log(localStorage.getItem("location"));
+      console.log(localStorage.removeItem("location"));
+
+      var user = document.getElementById("username");
+      var password = document.getElementById("password");
+
+      function login() {
+        console.log(user.value);
+        console.log(password.value);
+        if (user.value === localStorage.getItem("userName")) {
+          if (password.value === localStorage.getItem("Password")) {
+            alert("Login is successfull");
+          } else {
+            alert("your password is Incorrect");
+          }
+        } else {
+          alert("Your userame Invalid");
+        }
+      }
+
+      //session storage
+      sessionStorage.setItem("username", "NagalakshmiJK");
+      sessionStorage.getItem("username");
+
+      //cookies
+      document.cookie.setItem("username", "Hari");
+      document.cookie.getItem("username");
+    </script>
+  </body>
+</html>

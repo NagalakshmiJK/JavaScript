@@ -1,0 +1,8 @@
+// hello World print 
+function arg(){
+    console.log("Hello World")
+}
+function createHelloWorld() {
+    return { arg };
+}
+console.log(createHelloWorld());

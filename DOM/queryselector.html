@@ -1,0 +1,15 @@
+<button onclick="check()">click me</button>
+<h1>one</h1>
+<h1>two</h1>
+
+<script>
+    var tag = document.querySelectorAll('h1')
+    // console.log(tag[0].textContent)
+    // console.log(tag[1].textContent)
+    function check(){
+        for(i=0;i<tag.length;i++){
+        console.log(tag[i].textContent)
+        tag[i].style.color = "blue"
+    }
+    }
+</script>

@@ -1,0 +1,20 @@
+<button onclick="addhello()">ADD</button>
+<div class="additem">
+    <p>How to you feel this day</p>
+</div>
+
+<script>
+    let additem = document.querySelector('.additem')
+    console.log(additem)
+    function addhello(){
+        var addtag = document.createElement('div')
+        console.log(additem)
+        addtag.innerHTML=`<h2 onclick="removed(event)">Hello to All</h2>`
+        additem.prepend(addtag)
+    }
+    function removed(){
+        event.target.parentElement.remove()
+    }
+    
+    
+</script>

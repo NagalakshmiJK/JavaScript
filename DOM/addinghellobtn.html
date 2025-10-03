@@ -1,0 +1,11 @@
+<button  onclick="content()">Add</button>
+<div id="contentdisplay"></div>
+
+<script>
+    var print=document.getElementById('contentdisplay')
+    function content(){
+        var h1 = document.createElement('h1')
+        console.log(h1.textContent = "Hello")
+        print.append(h1)
+    }
+</script>

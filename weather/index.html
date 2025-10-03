@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Weather Checking</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Weather Check</h1>
+        <input id="cityname">
+        <button id="checking">Check</button>
+        <h1 id="weather-celcius"></h1>
+        <script>
+            let cityname = document.querySelector("#cityname")
+            let celcius = document.getElementById("weather-celcius")
+            const checkweather = document.getElementById("checking")
+            randomnum = Math.floor(Math.random()*50+1)
+            checkweather.addEventListener('click', function(){
+                // randomnum = Math.floor(Math.random()*50+1)
+                celcius.textContent = randomnum+"C";
+            })
+        </script>
+    </body>
+</html>
+
